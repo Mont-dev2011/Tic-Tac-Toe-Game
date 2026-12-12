@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="/styles.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.3.1/css/all.min.css">
+    <title>Tic-Tac-Toe Game</title>
+</head>
+<body>
+    <div id="game">
+        <button onclick="showSettings()" class="settings-button" onclick="showSettings()" title="Show Setttings"><i class="fas fa-cog"></i></button>
+        <div id="resultBoard"><span class="fa-x">X</span> <span class="fa-o">O</span> Game</div>
+        <div id="winBackdrop"></div>
+        <div class="squares">
+            <div class="square s1" onclick="makeMove(this)"></div>
+            <div class="square s2" onclick="makeMove(this)"></div>
+            <div class="square s3" onclick="makeMove(this)"></div>
+            <div class="square s4" onclick="makeMove(this)"></div>
+            <div class="square s5" onclick="makeMove(this)"></div>
+            <div class="square s6" onclick="makeMove(this)"></div>
+            <div class="square s7" onclick="makeMove(this)"></div>
+            <div class="square s8" onclick="makeMove(this)"></div>
+            <div class="square s9" onclick="makeMove(this)"></div>
+
+            <div id="winLine"></div>
+        </div>
+        <div class="points">
+            <div class="point-x">X <span id="xPoints">0</span></div>
+            <div class="point-o">O <span id="oPoints">0</span></div>
+        </div>
+    </div>
+    <div id="backdrop"></div>
+    <script src="/script.js"></script>
+</body>
+</html>
