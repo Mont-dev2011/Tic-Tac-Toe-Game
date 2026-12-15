@@ -228,7 +228,7 @@ class Ai {
     }
     start () {
         if (currentPlayer == 'O') {
-            const ai_levels = { easy: 0.35, normal: 0.60, hard: 0.85, impossible: 1 };
+            const ai_levels = { easy: 0.50, normal: 0.75, hard: 0.90, impossible: 1 };
             const isFocused = Math.random() <= ai_levels[this.level];
             isFocused ? this.findBestMove() : this.findRandomMove();
             const winner = gameLogic();
