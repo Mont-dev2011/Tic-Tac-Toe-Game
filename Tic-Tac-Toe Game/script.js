@@ -176,7 +176,7 @@ function showSettings() {
 
 function hideSettings() {
     settings_menu.style.animation = 'none';
-    settings_menu.style.animation = 'none';
+    backdrop.style.animation = 'none';
     void settings_menu.offsetHeight;
     settings_menu.style.animation = 'settingsAnimation 0.3s ease-in-out reverse forwards';
     backdrop.style.animation = 'winLineAnimation 0.3s ease-in-out reverse forwards';
@@ -228,7 +228,7 @@ class Ai {
     }
     start () {
         if (currentPlayer == 'O') {
-            const ai_levels = { easy: 0.25, normal: 0.50, hard: 0.75, impossible: 1 };
+            const ai_levels = { easy: 0.50, normal: 0.75, hard: 0.90, impossible: 1 };
             const isFocused = Math.random() <= ai_levels[this.level];
             isFocused ? this.findBestMove() : this.findRandomMove();
             const winner = gameLogic();
