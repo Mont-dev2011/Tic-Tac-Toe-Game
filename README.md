@@ -48,7 +48,7 @@ To run this project locally, you need a local development server because the pro
    ```
 2. **Navigate to the project directory:**
    ```bash
-   cd YOUR-REPO-NAME
+   cd Tic-Tac-Toe-Game
    ```
 3. **Run with a local server:**
    * Open the folder in **VS Code** and click **"Go Live"** using the **Live Server** extension.
