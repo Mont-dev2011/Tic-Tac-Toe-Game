@@ -209,6 +209,12 @@ function renderValuesInSettings() {
 }
 
 function applySettings(ai, ai_level, break_time, theme) {
+    const isSettingsChanged = 
+        settings.ai !== ai ||
+        settings.ai_level !== ai_level ||
+        settings.break_time !== break_time ||
+        settings.theme !== theme;
+
     settings.ai = ai;
     settings.ai_level = ai_level;
     settings.break_time = break_time;
@@ -216,8 +222,11 @@ function applySettings(ai, ai_level, break_time, theme) {
     document.documentElement.style.colorScheme = settings.theme;
     document.documentElement.className = settings.theme;
     sessionStorage.setItem("settings", JSON.stringify(settings));
-    resetGame();
-    hideSettings();
+
+    if (isSettingsChanged) {
+        resetGame();
+        hideSettings();
+    }
 }
 
 window.onload = () => applySettings(settings.ai, settings.ai_level, settings.break_time, settings.theme);
