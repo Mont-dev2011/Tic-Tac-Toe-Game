@@ -8,9 +8,9 @@ Challenge an unbeatable **Minimax AI** in this modern, responsive **Tic-Tac-Toe*
 
 * **🧠 Unbeatable Minimax AI:** Powered by a recursive game-tree search algorithm (`Minimax`) with depth-aware scoring (`10 - depth`) to prioritize faster wins and delay losses.
 * **🎚️ 4 Dynamic Difficulty Levels:** Uses probabilistic accuracy scaling to simulate human-like decision-making across different modes:
-  * **Easy 😊 (25% accuracy):** Casual play with mostly randomized moves.
-  * **Normal 😐 (50% accuracy):** A balanced blend of strategic and random moves.
-  * **Hard 😤 (75% accuracy):** High strategic awareness with rare openings.
+  * **Easy 😊 (35% accuracy):** Casual play with mostly randomized moves.
+  * **Normal 😐 (60% accuracy):** A balanced blend of strategic and random moves.
+  * **Hard 😤 (85% accuracy):** High strategic awareness with rare openings.
   * **Impossible 💀 (100% accuracy):** Mathematically optimal play—the best a human player can achieve is a draw.
 * **🎲 Non-Repetitive AI Behavior:** Evaluates all equally optimal moves and randomly chooses among them so the AI varies its openings instead of repeating the exact same pattern.
 * **👥 Local PvP Mode:** Seamlessly toggle off the AI to play head-to-head against a friend on the same device.
